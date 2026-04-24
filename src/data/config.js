@@ -30,15 +30,15 @@ export const BRAND_CONFIG = {
   },
   contact: {
     description:
-      "Have questions about sizing or availability? Reach out to our team in Nairobi.",
+      "Have questions about sizing or availability? Reach out to our team in Ibadan.",
     email: "kenitecollections@gmail.com",
-    phone: "+254 814 484 6259",
+    phone: "+234 814 484 6259",
     whatsapp: "https://wa.me/2348144846259",
-    address: "Luthuli Avenue, Nairobi, Kenya",
+    address: "New Ife Road Beyind Nigeria Brewery, Ibadan",
     workingDays: "Mon - Sat: 9:00 AM - 6:30 PM",
   },
   socials: {
-    instagram: "https://instagram.com",
+    instagram: "https://instagram.com/kenite_collections",
     tiktok: "https://tiktok.com",
   },
   footer: {
